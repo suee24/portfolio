@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f3ec" />
+  <meta name="description" content="Ang Sue-E — a three-year journey in Computer Engineering at Singapore Polytechnic. Explore embedded systems, mobile applications, IoT security, cloud, and AI projects with videos and original project reports." />
+  <meta property="og:title" content="Ang Sue-E — Computer Engineering Portfolio" />
+  <meta property="og:description" content="Three years of making, learning and building at Singapore Polytechnic." />
+  <meta property="og:type" content="website" />
+  <title>Ang Sue-E — Portfolio | Singapore Polytechnic</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="shell nav-shell">
+      <a class="brand" href="#top" aria-label="Ang Sue-E, back to top"><span class="brand-mark">S<span class="logo-dot">.</span>E</span><span class="brand-sub">PORTFOLIO <span class="divider-minor">/</span> 2024—2027</span></a>
+      <button class="mobile-menu" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="navMenu" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#work">Projects</a><a href="#journey">My journey</a><a href="#recognition">Beyond projects</a>
+        <a class="nav-cta" href="https://www.linkedin.com/in/sue-e-ang/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-prelude"><span class="eyebrow"><span class="signal"></span> HELLO, I'M SUE-E</span><span class="hero-right-note">SINGAPORE POLYTECHNIC <span aria-hidden="true">↗</span></span></div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <h1 id="hero-title">Curiosity<br />made <em>tangible.</em></h1>
+          <p class="hero-description">I'm <strong>Ang Sue-E</strong>, a Computer Engineering student who enjoys turning curious ideas into things people can <i>see, touch and use.</i></p>
+          <div class="hero-buttons"><a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="button button-plain" href="#journey">The 3-year story <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-smallprint"><span class="small-square" aria-hidden="true"></span> 2024 — 2027 <span class="splitter">•</span> Diploma in Computer Engineering <span class="splitter">•</span> Singapore</div>
+        </div>
+        <div class="hero-art" aria-label="Collage of my real project work">
+          <div class="art-gridlines" aria-hidden="true"></div>
+          <div class="hero-image hero-image-a"><img src="assets/images/mapp-hardware.webp" alt="Smart home prototype with a solar tracking tower" fetchpriority="high" /><div class="corner-tag">02 / BUILD</div></div>
+          <div class="hero-image hero-image-b"><img src="assets/images/5g-demo.webp" alt="5G camera and facial recognition demonstration on a laptop" /></div>
+          <div class="hero-image hero-image-c"><img src="assets/images/mad-app.webp" alt="Mobile app form created during Flutter coursework" /></div>
+          <div class="scribble" aria-hidden="true">↗</div>
+          <div class="art-bottom">AN EXPLORATION IN <strong>MAKING</strong> <span>↘</span></div>
+        </div>
+      </div>
+      <div class="hero-foot"><span>01 / 03 <span class="muted">— LEARN, EXPERIMENT, EVOLVE</span></span><span class="scroll-cue">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+    </section>
+
+    <section class="intro-band" id="about">
+      <div class="shell intro-grid">
+        <div class="intro-marker"><span class="eyebrow">01 &nbsp; / &nbsp; A LITTLE ABOUT ME</span><div class="outline-sun" aria-hidden="true">✳</div></div>
+        <div class="intro-statement"><h2>I like the moment when a <em>“what if”</em> becomes <span>“it works.”</span></h2><div class="intro-bottom"><p>Over three years at Singapore Polytechnic, my projects have grown from Arduino prototypes to Flutter applications, connected cloud systems and AI-assisted security demonstrations. I’ve learned to balance the technical details with how someone actually experiences a product.</p><p>What matters most to me isn't just the finished result. It's the thinking, teamwork and persistence behind it.</p></div></div>
+      </div>
+    </section>
+
+    <section class="work-section shell" id="work" aria-labelledby="work-title">
+      <div class="section-top"><span class="eyebrow">02 / SELECTED WORK</span><span class="index-no">01—11</span></div>
+      <div class="section-heading"><h2 id="work-title">Things I've <em>made.</em></h2><p>Coursework, competitions and explorations. Every project has a story, and most have a video or report to explore.</p></div>
+      <div class="filter-row"><div class="filters" id="filterButtons" role="group" aria-label="Filter projects by year"><button type="button" data-filter="all" aria-pressed="true" class="active">All projects <span>11</span></button><button type="button" data-filter="1" aria-pressed="false">Year 01</button><button type="button" data-filter="2" aria-pressed="false">Year 02</button><button type="button" data-filter="3" aria-pressed="false">Year 03</button></div><span class="filter-caption" id="filterStatus" aria-live="polite">Showing all 11 projects</span></div>
+      <div class="projects-grid" id="projectsGrid"></div>
+      <p class="projects-note"><span class="small-star">✳</span> Most featured projects were made with teammates. Each case study separates my contributions from the team's overall work.</p>
+    </section>
+
+    <section class="growth-section" id="journey">
+      <div class="shell">
+        <div class="section-top"><span class="eyebrow">03 / THE LEARNING CURVE</span><span class="index-no">THREE YEARS, MANY FIRSTS</span></div>
+        <div class="growth-header"><h2>Built in <em>chapters.</em></h2><p>Looking back, each year changed the way I approached a problem.</p></div>
+        <div class="timeline">
+          <div class="chapter"><div class="chapter-num">01 <span>— 2024 / 25</span></div><h3>Making things <i>work.</i></h3><p>My starting point was tangible: electronics, sensors, hardware enclosures and the first lines of C++ that make something move.</p><div class="chapter-tags"><span>Arduino</span><span>C++ fundamentals</span><span>AutoCAD</span><span>Laser cutting</span></div><a href="#work" data-year-link="1">See Year 1 work <span aria-hidden="true">↗</span></a></div>
+          <div class="chapter"><div class="chapter-num">02 <span>— 2025 / 26</span></div><h3>Making things <i>usable.</i></h3><p>I moved between hardware, app interfaces, software testing and design thinking. Technical ideas started needing convincing explanations and enjoyable interfaces.</p><div class="chapter-tags"><span>Flutter / Dart</span><span>Python / pytest</span><span>SQL / Docker</span><span>UX research</span></div><a href="#work" data-year-link="2">See Year 2 work <span aria-hidden="true">↗</span></a></div>
+          <div class="chapter"><div class="chapter-num">03 <span>— 2026 / 27</span></div><h3>Making things <i>connected.</i></h3><p>My projects expanded from single devices to entire systems: cloud dashboards, network communication, IoT security and AI-assisted experiences.</p><div class="chapter-tags"><span>Node-RED / MQTT</span><span>IoT security</span><span>Raspberry Pi / 5G</span><span>AI + edge</span></div><a href="#work" data-year-link="3">See Year 3 work <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section shell" aria-labelledby="skills-title">
+      <div class="section-top"><span class="eyebrow">04 / THE TOOLBOX</span><span class="index-no">ALWAYS LEARNING</span></div>
+      <div class="skills-layout"><h2 id="skills-title">Tools are<br/>just the <em>beginning.</em></h2><div class="skill-groups"><div><span class="skill-index">01</span><h3>Programming & software</h3><p>C++, Python, Dart / Flutter, HTML / CSS, SQL, pytest</p></div><div><span class="skill-index">02</span><h3>Hardware & prototyping</h3><p>Arduino, ESP32, Raspberry Pi, sensors, actuators, AutoCAD, laser cutting</p></div><div><span class="skill-index">03</span><h3>Cloud, networking & practices</h3><p>Node-RED, MQTT, IoT architectures, Docker, databases, 5G / edge computing</p></div><div><span class="skill-index">04</span><h3>Design & collaboration</h3><p>Prototyping, UI / UX, system diagrams, user research, technical pitching, teamwork</p></div></div></div>
+    </section>
+
+    <section class="recognition-section" id="recognition"><div class="shell">
+      <div class="section-top"><span class="eyebrow">05 / BEYOND THE CLASSROOM</span><span class="index-no">PEOPLE + PURPOSE</span></div>
+      <h2>More than <em>code.</em></h2>
+      <div class="beyond-grid"><article class="beyond-highlight"><div class="award-numeral" aria-hidden="true">✳</div><div class="beyond-label">NUS HumanITy Challenge · 2025</div><h3>Finalist</h3><p>Working on AgeWell showed me how technical curiosity and human needs can meet in a meaningful project.</p><a href="#project/agewell">Explore AgeWell <span aria-hidden="true">↗</span></a></article><article class="beyond-card"><div class="beyond-label">Community & service</div><h3>Learning from people.</h3><p>My volunteering through Singapore Polytechnic has included supporting primary school students and helping at community events, strengthening my communication and empathy.</p><span class="beyond-foot">VOLUNTEERING</span></article><article class="beyond-card"><div class="beyond-label">Self-directed learning</div><h3>Never done learning.</h3><p>Alongside coursework, I have completed AWS Academy Cloud Foundations and introductory Docker and Kubernetes certifications.</p><span class="beyond-foot">CLOUD & ENGINEERING</span></article></div>
+    </div></section>
+
+    <section class="next-section shell"><div class="next-copy"><span class="eyebrow">06 / WHAT'S NEXT</span><h2>Still curious.<br/><em>Still building.</em></h2><p>I'm excited to keep growing through university, learning how to develop thoughtful software and connected systems that make everyday experiences better.</p><a class="button button-dark" href="https://www.linkedin.com/in/sue-e-ang/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div><div class="next-art" aria-hidden="true"><span class="big-glyph">S<span>✳</span>E</span><span class="next-annotation">THE BEST PART?<br/>THERE'S MORE TO LEARN.</span></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-layout"><div class="footer-brand">ANG SUE-E <span>© <span id="yearNow">2026</span></span></div><div>COMPUTER ENGINEERING · SINGAPORE POLYTECHNIC</div><a href="#top">BACK TO TOP ↑</a></div></footer>
+
+  <div class="case-layer" id="caseLayer" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+    <div class="case-surface" tabindex="-1">
+      <div class="case-topbar"><a href="#work" class="case-back" id="closeCase"><span aria-hidden="true">←</span> Back to all projects</a><div>ANG SUE-E <span class="mini-asterisk">✳</span> PORTFOLIO</div></div>
+      <article id="caseContent"></article>
+      <div class="case-bottom-nav"><a href="#work">← All projects</a><a href="https://www.linkedin.com/in/sue-e-ang/" target="_blank" rel="noopener noreferrer">Get in touch ↗</a></div>
+    </div>
+  </div>
+</body>
+</html>
